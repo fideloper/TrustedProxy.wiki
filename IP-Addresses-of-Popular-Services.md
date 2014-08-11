@@ -50,3 +50,7 @@ return array(
     ),
 );
 ```
+
+## MaxCDN
+
+[According to their documentation](http://support.maxcdn.com/how-to-whitelist-edge-cluster-ip-addresses/), you should [contact their support](http://support.maxcdn.com/support-request/) to find out which edge servers you are provisioned on in order to set them as a trusted proxy.
