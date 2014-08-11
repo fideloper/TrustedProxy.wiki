@@ -54,3 +54,7 @@ return array(
 ## MaxCDN
 
 [According to their documentation](http://support.maxcdn.com/how-to-whitelist-edge-cluster-ip-addresses/), you should [contact their support](http://support.maxcdn.com/support-request/) to find out which edge servers you are provisioned on in order to set them as a trusted proxy.
+
+## Linode Node Balancers
+
+Linode does not give out an IP address range, but you are assigned a specific IP address when you use the Node Balancer service. You can login to get the IP address, or use their [Node Balancer API's List method](https://www.linode.com/api/nodebalancer/nodebalancer.list) to get the IP addresses of the Node Balancers you are using.
