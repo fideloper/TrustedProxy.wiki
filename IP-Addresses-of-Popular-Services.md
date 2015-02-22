@@ -2,7 +2,7 @@ Some PaaS services, such as CDNs and host providers, offer proxy services. Here 
 
 ## Rackspace Load Balancers
 
-Rackspace does not document there load balancer IP addresses (they are constantly changing), and so we must trust all possible addresses:
+Rackspace does not document their load balancer IP addresses (they are constantly changing), and so we must trust all possible addresses:
 
 ```php
 <?php
@@ -13,7 +13,7 @@ return array(
 
 ## AWS Elastic Load Balancers
 
-AWS does not document there load balancer IP addresses (they are constantly changing), and so we must trust all possible addresses:
+AWS does not document their load balancer IP addresses (they are constantly changing), and so we must trust all possible addresses:
 
 ```php
 <?php
