@@ -24,32 +24,37 @@ return array(
 
 ## CloudFlare
 
-CloudFlare will let you know the IP addresses they use when proxying requests to your server. CloudFlare has a [documented list of IP ranges](https://www.cloudflare.com/ips). As of 8/11/2014, they are as follows:
+CloudFlare will let you know the IP addresses they use when proxying requests to your server. CloudFlare has a [documented list of IP ranges](https://www.cloudflare.com/ips). As of 8/27/2015, they are as follows:
 
 ```php
 return array(
     'proxies' => array(
-        '199.27.128.0/21',
-        '173.245.48.0/20',
-        '103.21.244.0/22',
-        '103.22.200.0/22',
-        '103.31.4.0/22',
-        '141.101.64.0/18',
-        '108.162.192.0/18',
-        '190.93.240.0/20',
-        '188.114.96.0/20',
-        '197.234.240.0/22',
-        '198.41.128.0/17',
-        '162.158.0.0/15',
-        '104.16.0.0/12',
-        '2400:cb00::/32',
-        '2606:4700::/32',
-        '2803:f800::/32',
-        '2405:b500::/32',
-        '2405:8100::/32'
+		'103.21.244.0/22',
+		'103.22.200.0/22',
+		'103.31.4.0/22',
+		'104.16.0.0/12',
+		'108.162.192.0/18',
+		'141.101.64.0/18',
+		'162.158.0.0/15',
+		'172.64.0.0/13',
+		'173.245.48.0/20',
+		'188.114.96.0/20',
+		'190.93.240.0/20',
+		'197.234.240.0/22',
+		'198.41.128.0/17',
+		'199.27.128.0/21',
+		'2400:cb00::/32',
+		'2405:8100::/32',
+		'2405:b500::/32',
+		'2606:4700::/32',
+		'2803:f800::/32',
     ),
 );
 ```
+
+Tip: To colaborate and update this IPs easily, use the following regex in a texteditor:
+
+Find: ```(^.+$)``` then Replace All:  ```\t\t'$1'```
 
 ## MaxCDN
 
