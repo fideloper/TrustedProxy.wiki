@@ -34,7 +34,7 @@ return array(
 		'103.31.4.0/22',
 		'104.16.0.0/12',
 		'108.162.192.0/18',
-                '131.0.72.0/22'
+		'131.0.72.0/22'
 		'141.101.64.0/18',
 		'162.158.0.0/15',
 		'172.64.0.0/13',
@@ -53,7 +53,7 @@ return array(
 );
 ```
 
-Tip: To colaborate and update this IPs easily, use the following regex in a texteditor:
+Tip: To collaborate and update this IPs easily, use the following regex in a text editor:
 
 Find: ```(^.+$)``` then Replace All:  ```\t\t'$1'```
 
