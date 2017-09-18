@@ -24,7 +24,7 @@ return array(
 
 ## CloudFlare
 
-CloudFlare will let you know the IP addresses they use when proxying requests to your server. CloudFlare has a [documented list of IP ranges](https://www.cloudflare.com/ips). As of 5/26/2017, they are as follows:
+CloudFlare will let you know the IP addresses they use when proxying requests to your server. CloudFlare has a [documented list of IP ranges](https://www.cloudflare.com/ips). As of 9/18/2017, they are as follows:
 
 ```php
 return array(
@@ -43,7 +43,6 @@ return array(
         '190.93.240.0/20',
         '197.234.240.0/22',
         '198.41.128.0/17',
-        '199.27.128.0/21',
         '2400:cb00::/32',
         '2405:8100::/32',
         '2405:b500::/32',
