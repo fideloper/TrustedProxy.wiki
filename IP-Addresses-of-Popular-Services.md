@@ -65,3 +65,27 @@ Find: ```(^.+$)``` then Replace All:  ```\t\t'$1'```
 ## Linode Node Balancers
 
 Linode does not give out an IP address range, but you are assigned a specific IP address when you use the Node Balancer service. You can login to get the IP address, or use their [Node Balancer API's List method](https://www.linode.com/api/nodebalancer/nodebalancer.list) to get the IP addresses of the Node Balancers you are using.
+
+## Incapsula
+
+Incapsula has a [documented list of IP ranges](https://incapsula.zendesk.com/hc/en-us/articles/200627570-Restricting-direct-access-to-your-website-Incapsula-s-IP-addresses-). As of 4 September 2017, they are as follows:
+
+```php
+return array(
+    'proxies' => array(
+        '199.83.128.0/21',
+        '198.143.32.0/19',
+        '149.126.72.0/21',
+        '103.28.248.0/22',
+        '45.64.64.0/22',
+        '185.11.124.0/22',
+        '192.230.64.0/18',
+        '107.154.0.0/16',
+        '45.60.0.0/16',
+        '45.223.0.0/16',
+        '2a02:e980::/29',
+    ),
+);
+```
+
+There is also an API endpoint that can be used to get the IP addresses programmatically, it is documented on the same page linked above.
