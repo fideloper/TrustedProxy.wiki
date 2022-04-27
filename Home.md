@@ -1,4 +1,4 @@
-## Setup Laravel 4.0 - 5.4
+## Setup Laravel 5.0 - 5.4
 
 Add the Service Provider:
 
