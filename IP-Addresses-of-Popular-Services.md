@@ -67,9 +67,9 @@ Find: ```(^.+$)``` then Replace All:  ```\t\t'$1'```
 
 Linode does not give out an IP address range, but you are assigned a specific IP address when you use the Node Balancer service. You can login to get the IP address, or use their [Node Balancer API's List method](https://www.linode.com/api/nodebalancer/nodebalancer.list) to get the IP addresses of the Node Balancers you are using.
 
-## Incapsula
+## Imperva Cloud WAF (Incapsula)
 
-Incapsula has a [documented list of IP ranges](https://incapsula.zendesk.com/hc/en-us/articles/200627570-Restricting-direct-access-to-your-website-Incapsula-s-IP-addresses-). As of 4 September 2017, they are as follows:
+Imperva Cloud WAF (Incapsula) has a [documented list of IP ranges](https://docs.imperva.com/bundle/z-kb-articles-km/page/c85245b7.html). As of 26 February 2024, they are as follows:
 
 ```php
 return [
@@ -84,6 +84,7 @@ return [
         '107.154.0.0/16',
         '45.60.0.0/16',
         '45.223.0.0/16',
+        '131.125.128.0/17',
         '2a02:e980::/29',
     ],
 ];
